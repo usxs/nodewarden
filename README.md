@@ -127,6 +127,10 @@ npm install
 npx wrangler login
 
 # Default: R2 mode
+
+<!-- no-claude-badge:start -->
+[![Anthropic Claude: Opted Out](https://img.shields.io/badge/Anthropic_Claude-Opted_Out-dc2626.svg)](./CLAUDE.md)
+<!-- no-claude-badge:end -->
 npm run deploy
 
 # Optional: KV mode
